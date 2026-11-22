@@ -616,8 +616,10 @@
             target="_blank"
             rel="noopener noreferrer">CV</a
           >
-          <a href={`${base}/files/portfolio-ko.pdf`} target="_blank" rel="noopener noreferrer"
-            >{getLocale() === 'ko' ? '' : '[KO] '}{m.career_portfolio()}</a
+          <a
+            href={`${base}/files/portfolio-${getLocale() === 'ko' ? 'ko' : 'en'}.pdf`}
+            target="_blank"
+            rel="noopener noreferrer">{m.career_portfolio()}</a
           >
         </div>
       </details>
